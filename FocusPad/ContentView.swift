@@ -1,61 +1,115 @@
-//
-//  ContentView.swift
-//  FocusPad
-//
-//  Created by Adel Ismail on 04/11/2025.
-//
-
 import SwiftUI
 import SwiftData
 
 struct ContentView: View {
+    // SwiftData context
     @Environment(\.modelContext) private var modelContext
-    @Query private var items: [Item]
+
+    // UI state
+    @State private var morningStart: String = "09:00"
+    @State private var eveningStart: String = "16:00"
+    @State private var budget: Int = 240           // دقائق اليوم
+    @State private var sliceMinutes: Int = 50      // طول الشريحة
+    @State private var lastMessage: String = ""
+
+    // جلب البلوكات مرتبة
+    @Query(sort: [SortDescriptor(\PlanBlock.start, order: .forward)])
+    private var allBlocks: [PlanBlock]
+
+    // بلوكات اليوم فقط
+    private var todayBlocks: [PlanBlock] {
+        let tz = TimeZone(identifier: "Africa/Cairo") ?? .current
+        var cal = Calendar(identifier: .gregorian); cal.timeZone = tz
+        let start = cal.startOfDay(for: Date())
+        let end = cal.date(byAdding: .day, value: 1, to: start)!
+        return allBlocks.filter { $0.start >= start && $0.start < end }
+    }
 
     var body: some View {
-        NavigationSplitView {
+        NavigationStack {
             List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
+                Section("Planner") {
+                    HStack {
+                        Text("Morning")
+                        Spacer()
+                        Text(morningStart)
+                            .monospacedDigit()
+                    }
+                    HStack {
+                        Text("Evening")
+                        Spacer()
+                        Text(eveningStart)
+                            .monospacedDigit()
+                    }
+                    HStack {
+                        Text("Daily minutes: \(budget)")
+                        Spacer()
+                        Stepper("", value: $budget, in: 60...720, step: 10)
+                            .labelsHidden()
+                    }
+                    HStack {
+                        Text("Slice length: \(sliceMinutes) min")
+                        Spacer()
+                        Stepper("", value: $sliceMinutes, in: 15...120, step: 5)
+                            .labelsHidden()
+                    }
+
+                    Button {
+                        do {
+                            let created = try PlannerEnginePro.planToday(
+                                context: modelContext,
+                                morningStart: morningStart,
+                                eveningStart: eveningStart,
+                                totalMinutes: budget,
+                                sliceMinutes: sliceMinutes
+                            )
+                            lastMessage = "Planned \(created) blocks."
+                        } catch {
+                            lastMessage = "Failed to auto-plan: \(error.localizedDescription)"
+                        }
                     } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
+                        Label("Auto-plan today", systemImage: "hammer")
                     }
                 }
-                .onDelete(perform: deleteItems)
-            }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
+
+                if !lastMessage.isEmpty {
+                    Section {
+                        Text(lastMessage).foregroundStyle(.secondary)
+                    }
                 }
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
+
+                Section("Today's Plan") {
+                    if todayBlocks.isEmpty {
+                        Text("No plan yet.").foregroundStyle(.secondary)
+                    } else {
+                        ForEach(todayBlocks, id: \.persistentModelID) { b in
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text(b.taskTitle).font(.headline)
+                                Text("\(timeRange(b.start, b.end))  •  \(b.statusRaw)")
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                        .onDelete { idx in
+                            for i in idx { modelContext.delete(todayBlocks[i]) }
+                            try? modelContext.save()
+                        }
                     }
                 }
             }
-        } detail: {
-            Text("Select an item")
+            .navigationTitle("Today")
         }
     }
 
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(timestamp: Date())
-            modelContext.insert(newItem)
-        }
-    }
+    // MARK: - Helpers
 
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            for index in offsets {
-                modelContext.delete(items[index])
-            }
-        }
+    private func timeRange(_ start: Date, _ end: Date) -> String {
+        let tz = TimeZone(identifier: "Africa/Cairo") ?? .current
+        var cal = Calendar(identifier: .gregorian); cal.timeZone = tz
+        let f = DateFormatter()
+        f.calendar = cal
+        f.timeZone = tz
+        f.dateFormat = "HH:mm"
+        return "\(f.string(from: start))–\(f.string(from: end))"
     }
-}
-
-#Preview {
-    ContentView()
-        .modelContainer(for: Item.self, inMemory: true)
 }

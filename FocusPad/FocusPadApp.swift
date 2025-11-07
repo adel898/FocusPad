@@ -1,32 +1,32 @@
-//
-//  FocusPadApp.swift
-//  FocusPad
-//
-//  Created by Adel Ismail on 04/11/2025.
-//
-
 import SwiftUI
-import SwiftData
+import SwiftData   // ← مهم
 
 @main
 struct FocusPadApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
-
     var body: some Scene {
         WindowGroup {
             ContentView()
         }
-        .modelContainer(sharedModelContainer)
+        .modelContainer(for: [
+            Term.self,
+            Course.self,
+            Topic.self,
+            Assessment.self,
+            ManualEvent.self,
+            StudyTask.self,
+            PlanBlock.self,
+            PomodoroSession.self,
+            ProgressLog.self,
+            NotePage.self,
+            GradeItem.self,
+            GradeRecord.self,
+            PerformanceProfile.self,
+            ScheduleSource.self,
+            ICSImport.self,
+            EventTemplate.self,
+            EventOccurrence.self,
+            DayCheckIn.self,
+            AnalyticsSnapshot.self
+        ]) // ← تربط SwiftData بالتطبيق
     }
 }

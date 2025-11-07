@@ -6,8 +6,91 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3B1E4D7E2EBAA19A00056144 /* Term.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D7D2EBAA19A00056144 /* Term.swift */; };
+		3B1E4D802EBAA28F00056144 /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D7F2EBAA27800056144 /* Course.swift */; };
+		3B1E4D822EBAA33400056144 /* Topic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D812EBAA32F00056144 /* Topic.swift */; };
+		3B1E4D842EBAA3AC00056144 /* Assessment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D832EBAA3A800056144 /* Assessment.swift */; };
+		3B1E4D862EBAA46800056144 /* ManualEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D852EBAA46200056144 /* ManualEvent.swift */; };
+		3B1E4D882EBAA4B700056144 /* StudyTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D872EBAA4B400056144 /* StudyTask.swift */; };
+		3B1E4D8A2EBAA4ED00056144 /* PlanBlock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D892EBAA4E900056144 /* PlanBlock.swift */; };
+		3B1E4D8C2EBAA53A00056144 /* PomodoroSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D8B2EBAA53600056144 /* PomodoroSession.swift */; };
+		3B1E4D8E2EBAA57300056144 /* ProgressLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D8D2EBAA57000056144 /* ProgressLog.swift */; };
+		3B1E4D902EBAA5BE00056144 /* NotePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D8F2EBAA5B200056144 /* NotePage.swift */; };
+		3B1E4D922EBAA5FD00056144 /* GradeItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D912EBAA5FA00056144 /* GradeItem.swift */; };
+		3B1E4D942EBAA64A00056144 /* GradeRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D932EBAA64600056144 /* GradeRecord.swift */; };
+		3B1E4D962EBAA69300056144 /* PerformanceProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D952EBAA68F00056144 /* PerformanceProfile.swift */; };
+		3B1E4D982EBAA6E700056144 /* ScheduleSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D972EBAA6E300056144 /* ScheduleSource.swift */; };
+		3B1E4D9A2EBAA70000056144 /* ICSImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D992EBAA6FD00056144 /* ICSImport.swift */; };
+		3B1E4D9C2EBAA78D00056144 /* EventTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D9B2EBAA78800056144 /* EventTemplate.swift */; };
+		3B1E4D9E2EBAA7A900056144 /* EventOccurrence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D9D2EBAA79A00056144 /* EventOccurrence.swift */; };
+		3B1E4DA02EBAA80B00056144 /* DayCheckIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4D9F2EBAA80800056144 /* DayCheckIn.swift */; };
+		3B1E4DA22EBAA82400056144 /* AnalyticsSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4DA12EBAA82000056144 /* AnalyticsSnapshot.swift */; };
+		3B1E4DA52EBAA9E600056144 /* ModelContainerProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4DA42EBAA9DE00056144 /* ModelContainerProvider.swift */; };
+		3B1E4DA82EBAAA9800056144 /* FPNotificationCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4DA72EBAAA9400056144 /* FPNotificationCenter.swift */; };
+		3B1E4DAB2EBAAAF900056144 /* ClipboardHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4DAA2EBAAAF300056144 /* ClipboardHelper.swift */; };
+		3B1E4DAD2EBAAB1C00056144 /* ExternalWorkspaceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4DAC2EBAAB1900056144 /* ExternalWorkspaceManager.swift */; };
+		3B1E4DB52EBAAD9900056144 /* PlanTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1E4DB42EBAAD9100056144 /* PlanTimelineView.swift */; };
+		3B5EF85E2EBBAC210052DD12 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5EF85D2EBBAC1A0052DD12 /* AnalyticsView.swift */; };
+		3B5EF8612EBBAEA00052DD12 /* CourseStyling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5EF8602EBBAE990052DD12 /* CourseStyling.swift */; };
+		3B5EF8632EBBAFB20052DD12 /* ExamDayBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5EF8622EBBAFAE0052DD12 /* ExamDayBanner.swift */; };
+		3B5EF8672EBBC5A20052DD12 /* PlannerEngineSprint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5EF8662EBBC5980052DD12 /* PlannerEngineSprint.swift */; };
+		3B5EF86A2EBBC5D70052DD12 /* SprintPlannerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5EF8692EBBC5CD0052DD12 /* SprintPlannerSheet.swift */; };
+		3B5EF86C2EBBE0D70052DD12 /* PlanBlock+KindBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5EF86B2EBBE0D40052DD12 /* PlanBlock+KindBridge.swift */; };
+		3B5EF86E2EBBF0400052DD12 /* PlannerEnginePro+ExamMeta.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5EF86D2EBBF03B0052DD12 /* PlannerEnginePro+ExamMeta.swift */; };
+		3B775C9B2EBB7E6900D492B8 /* PlannerEngineLite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775C9A2EBB7E6500D492B8 /* PlannerEngineLite.swift */; };
+		3B775C9E2EBB80B500D492B8 /* EndSessionFeedbackSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775C9D2EBB80A300D492B8 /* EndSessionFeedbackSheet.swift */; };
+		3B775CA02EBB84D200D492B8 /* FPNotificationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775C9F2EBB84C700D492B8 /* FPNotificationDelegate.swift */; };
+		3B775CA22EBB93B100D492B8 /* RuntimeSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775CA12EBB93A900D492B8 /* RuntimeSessionManager.swift */; };
+		3B775CA72EBB98FA00D492B8 /* StudyKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775CA62EBB98E600D492B8 /* StudyKind.swift */; };
+		3B775CAA2EBB992500D492B8 /* SessionLauncherSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775CA92EBB992100D492B8 /* SessionLauncherSheet.swift */; };
+		3B775CAF2EBB9EC600D492B8 /* ProfileTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775CAE2EBB9EBD00D492B8 /* ProfileTracker.swift */; };
+		3B775CB22EBBA85600D492B8 /* InitialSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775CB12EBBA85000D492B8 /* InitialSeed.swift */; };
+		3B775CB42EBBA87600D492B8 /* PlannerEnginePro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B775CB32EBBA86C00D492B8 /* PlannerEnginePro.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3B1E4D692EBA9D0A00056144 /* FocusPad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B1E4D7D2EBAA19A00056144 /* Term.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Term.swift; sourceTree = "<group>"; };
+		3B1E4D7F2EBAA27800056144 /* Course.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Course.swift; sourceTree = "<group>"; };
+		3B1E4D812EBAA32F00056144 /* Topic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Topic.swift; sourceTree = "<group>"; };
+		3B1E4D832EBAA3A800056144 /* Assessment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assessment.swift; sourceTree = "<group>"; };
+		3B1E4D852EBAA46200056144 /* ManualEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualEvent.swift; sourceTree = "<group>"; };
+		3B1E4D872EBAA4B400056144 /* StudyTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyTask.swift; sourceTree = "<group>"; };
+		3B1E4D892EBAA4E900056144 /* PlanBlock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanBlock.swift; sourceTree = "<group>"; };
+		3B1E4D8B2EBAA53600056144 /* PomodoroSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroSession.swift; sourceTree = "<group>"; };
+		3B1E4D8D2EBAA57000056144 /* ProgressLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressLog.swift; sourceTree = "<group>"; };
+		3B1E4D8F2EBAA5B200056144 /* NotePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotePage.swift; sourceTree = "<group>"; };
+		3B1E4D912EBAA5FA00056144 /* GradeItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradeItem.swift; sourceTree = "<group>"; };
+		3B1E4D932EBAA64600056144 /* GradeRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradeRecord.swift; sourceTree = "<group>"; };
+		3B1E4D952EBAA68F00056144 /* PerformanceProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceProfile.swift; sourceTree = "<group>"; };
+		3B1E4D972EBAA6E300056144 /* ScheduleSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleSource.swift; sourceTree = "<group>"; };
+		3B1E4D992EBAA6FD00056144 /* ICSImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ICSImport.swift; sourceTree = "<group>"; };
+		3B1E4D9B2EBAA78800056144 /* EventTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventTemplate.swift; sourceTree = "<group>"; };
+		3B1E4D9D2EBAA79A00056144 /* EventOccurrence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventOccurrence.swift; sourceTree = "<group>"; };
+		3B1E4D9F2EBAA80800056144 /* DayCheckIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayCheckIn.swift; sourceTree = "<group>"; };
+		3B1E4DA12EBAA82000056144 /* AnalyticsSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsSnapshot.swift; sourceTree = "<group>"; };
+		3B1E4DA42EBAA9DE00056144 /* ModelContainerProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelContainerProvider.swift; sourceTree = "<group>"; };
+		3B1E4DA72EBAAA9400056144 /* FPNotificationCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FPNotificationCenter.swift; sourceTree = "<group>"; };
+		3B1E4DAA2EBAAAF300056144 /* ClipboardHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardHelper.swift; sourceTree = "<group>"; };
+		3B1E4DAC2EBAAB1900056144 /* ExternalWorkspaceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalWorkspaceManager.swift; sourceTree = "<group>"; };
+		3B1E4DB42EBAAD9100056144 /* PlanTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTimelineView.swift; sourceTree = "<group>"; };
+		3B5EF85D2EBBAC1A0052DD12 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
+		3B5EF8602EBBAE990052DD12 /* CourseStyling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseStyling.swift; sourceTree = "<group>"; };
+		3B5EF8622EBBAFAE0052DD12 /* ExamDayBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamDayBanner.swift; sourceTree = "<group>"; };
+		3B5EF8662EBBC5980052DD12 /* PlannerEngineSprint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerEngineSprint.swift; sourceTree = "<group>"; };
+		3B5EF8692EBBC5CD0052DD12 /* SprintPlannerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SprintPlannerSheet.swift; sourceTree = "<group>"; };
+		3B5EF86B2EBBE0D40052DD12 /* PlanBlock+KindBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlanBlock+KindBridge.swift"; sourceTree = "<group>"; };
+		3B5EF86D2EBBF03B0052DD12 /* PlannerEnginePro+ExamMeta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlannerEnginePro+ExamMeta.swift"; sourceTree = "<group>"; };
+		3B775C9A2EBB7E6500D492B8 /* PlannerEngineLite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerEngineLite.swift; sourceTree = "<group>"; };
+		3B775C9D2EBB80A300D492B8 /* EndSessionFeedbackSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndSessionFeedbackSheet.swift; sourceTree = "<group>"; };
+		3B775C9F2EBB84C700D492B8 /* FPNotificationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FPNotificationDelegate.swift; sourceTree = "<group>"; };
+		3B775CA12EBB93A900D492B8 /* RuntimeSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuntimeSessionManager.swift; sourceTree = "<group>"; };
+		3B775CA62EBB98E600D492B8 /* StudyKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyKind.swift; sourceTree = "<group>"; };
+		3B775CA92EBB992100D492B8 /* SessionLauncherSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionLauncherSheet.swift; sourceTree = "<group>"; };
+		3B775CAE2EBB9EBD00D492B8 /* ProfileTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileTracker.swift; sourceTree = "<group>"; };
+		3B775CB12EBBA85000D492B8 /* InitialSeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InitialSeed.swift; sourceTree = "<group>"; };
+		3B775CB32EBBA86C00D492B8 /* PlannerEnginePro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerEnginePro.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +115,8 @@
 		3B1E4D602EBA9D0A00056144 = {
 			isa = PBXGroup;
 			children = (
+				3B1E4DAE2EBAAB9300056144 /* Features */,
+				3B1E4D792EBAA08400056144 /* Core */,
 				3B1E4D6B2EBA9D0A00056144 /* FocusPad */,
 				3B1E4D6A2EBA9D0A00056144 /* Products */,
 			);
@@ -43,6 +128,164 @@
 				3B1E4D692EBA9D0A00056144 /* FocusPad.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3B1E4D792EBAA08400056144 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				3B5EF85F2EBBAE920052DD12 /* UI */,
+				3B775CB02EBBA84100D492B8 /* Setup */,
+				3B775CAD2EBB9EA900D492B8 /* Analytics */,
+				3B775C9C2EBB808D00D492B8 /* Session */,
+				3B775C992EBB7E5800D492B8 /* Planning */,
+				3B1E4DA92EBAAAE700056144 /* Workspace */,
+				3B1E4DA62EBAAA7F00056144 /* Notifications */,
+				3B1E4DA32EBAA9CC00056144 /* Persistence */,
+				3B1E4D7C2EBAA16300056144 /* Models */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3B1E4D7C2EBAA16300056144 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3B775CA62EBB98E600D492B8 /* StudyKind.swift */,
+				3B5EF86B2EBBE0D40052DD12 /* PlanBlock+KindBridge.swift */,
+				3B1E4DA12EBAA82000056144 /* AnalyticsSnapshot.swift */,
+				3B1E4D9F2EBAA80800056144 /* DayCheckIn.swift */,
+				3B1E4D9D2EBAA79A00056144 /* EventOccurrence.swift */,
+				3B1E4D9B2EBAA78800056144 /* EventTemplate.swift */,
+				3B1E4D992EBAA6FD00056144 /* ICSImport.swift */,
+				3B1E4D972EBAA6E300056144 /* ScheduleSource.swift */,
+				3B1E4D952EBAA68F00056144 /* PerformanceProfile.swift */,
+				3B1E4D932EBAA64600056144 /* GradeRecord.swift */,
+				3B1E4D912EBAA5FA00056144 /* GradeItem.swift */,
+				3B1E4D8F2EBAA5B200056144 /* NotePage.swift */,
+				3B1E4D8D2EBAA57000056144 /* ProgressLog.swift */,
+				3B1E4D8B2EBAA53600056144 /* PomodoroSession.swift */,
+				3B1E4D892EBAA4E900056144 /* PlanBlock.swift */,
+				3B1E4D872EBAA4B400056144 /* StudyTask.swift */,
+				3B1E4D852EBAA46200056144 /* ManualEvent.swift */,
+				3B1E4D832EBAA3A800056144 /* Assessment.swift */,
+				3B1E4D812EBAA32F00056144 /* Topic.swift */,
+				3B1E4D7F2EBAA27800056144 /* Course.swift */,
+				3B1E4D7D2EBAA19A00056144 /* Term.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3B1E4DA32EBAA9CC00056144 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				3B1E4DA42EBAA9DE00056144 /* ModelContainerProvider.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		3B1E4DA62EBAAA7F00056144 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				3B775C9F2EBB84C700D492B8 /* FPNotificationDelegate.swift */,
+				3B1E4DA72EBAAA9400056144 /* FPNotificationCenter.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		3B1E4DA92EBAAAE700056144 /* Workspace */ = {
+			isa = PBXGroup;
+			children = (
+				3B1E4DAC2EBAAB1900056144 /* ExternalWorkspaceManager.swift */,
+				3B1E4DAA2EBAAAF300056144 /* ClipboardHelper.swift */,
+			);
+			path = Workspace;
+			sourceTree = "<group>";
+		};
+		3B1E4DAE2EBAAB9300056144 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				3B5EF8682EBBC5C30052DD12 /* Planning */,
+				3B5EF85C2EBBAC0B0052DD12 /* Analytics */,
+				3B775CA82EBB991700D492B8 /* Session */,
+				3B1E4DB12EBAABE500056144 /* Today */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3B1E4DB12EBAABE500056144 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				3B5EF8622EBBAFAE0052DD12 /* ExamDayBanner.swift */,
+				3B1E4DB42EBAAD9100056144 /* PlanTimelineView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		3B5EF85C2EBBAC0B0052DD12 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				3B5EF85D2EBBAC1A0052DD12 /* AnalyticsView.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		3B5EF85F2EBBAE920052DD12 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				3B5EF8602EBBAE990052DD12 /* CourseStyling.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		3B5EF8682EBBC5C30052DD12 /* Planning */ = {
+			isa = PBXGroup;
+			children = (
+				3B5EF8692EBBC5CD0052DD12 /* SprintPlannerSheet.swift */,
+			);
+			path = Planning;
+			sourceTree = "<group>";
+		};
+		3B775C992EBB7E5800D492B8 /* Planning */ = {
+			isa = PBXGroup;
+			children = (
+				3B5EF8662EBBC5980052DD12 /* PlannerEngineSprint.swift */,
+				3B775CB32EBBA86C00D492B8 /* PlannerEnginePro.swift */,
+				3B5EF86D2EBBF03B0052DD12 /* PlannerEnginePro+ExamMeta.swift */,
+				3B775C9A2EBB7E6500D492B8 /* PlannerEngineLite.swift */,
+			);
+			path = Planning;
+			sourceTree = "<group>";
+		};
+		3B775C9C2EBB808D00D492B8 /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				3B775CA12EBB93A900D492B8 /* RuntimeSessionManager.swift */,
+				3B775C9D2EBB80A300D492B8 /* EndSessionFeedbackSheet.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		3B775CA82EBB991700D492B8 /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				3B775CA92EBB992100D492B8 /* SessionLauncherSheet.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		3B775CAD2EBB9EA900D492B8 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				3B775CAE2EBB9EBD00D492B8 /* ProfileTracker.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		3B775CB02EBBA84100D492B8 /* Setup */ = {
+			isa = PBXGroup;
+			children = (
+				3B775CB12EBBA85000D492B8 /* InitialSeed.swift */,
+			);
+			path = Setup;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +362,46 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3B1E4DAB2EBAAAF900056144 /* ClipboardHelper.swift in Sources */,
+				3B775CAF2EBB9EC600D492B8 /* ProfileTracker.swift in Sources */,
+				3B1E4D902EBAA5BE00056144 /* NotePage.swift in Sources */,
+				3B775CB42EBBA87600D492B8 /* PlannerEnginePro.swift in Sources */,
+				3B5EF86A2EBBC5D70052DD12 /* SprintPlannerSheet.swift in Sources */,
+				3B1E4D962EBAA69300056144 /* PerformanceProfile.swift in Sources */,
+				3B1E4DA02EBAA80B00056144 /* DayCheckIn.swift in Sources */,
+				3B1E4D802EBAA28F00056144 /* Course.swift in Sources */,
+				3B1E4D822EBAA33400056144 /* Topic.swift in Sources */,
+				3B1E4DA82EBAAA9800056144 /* FPNotificationCenter.swift in Sources */,
+				3B1E4D862EBAA46800056144 /* ManualEvent.swift in Sources */,
+				3B5EF8612EBBAEA00052DD12 /* CourseStyling.swift in Sources */,
+				3B1E4DA22EBAA82400056144 /* AnalyticsSnapshot.swift in Sources */,
+				3B5EF8672EBBC5A20052DD12 /* PlannerEngineSprint.swift in Sources */,
+				3B775CB22EBBA85600D492B8 /* InitialSeed.swift in Sources */,
+				3B775CA72EBB98FA00D492B8 /* StudyKind.swift in Sources */,
+				3B775CA02EBB84D200D492B8 /* FPNotificationDelegate.swift in Sources */,
+				3B1E4D842EBAA3AC00056144 /* Assessment.swift in Sources */,
+				3B1E4D942EBAA64A00056144 /* GradeRecord.swift in Sources */,
+				3B5EF85E2EBBAC210052DD12 /* AnalyticsView.swift in Sources */,
+				3B775C9E2EBB80B500D492B8 /* EndSessionFeedbackSheet.swift in Sources */,
+				3B5EF86C2EBBE0D70052DD12 /* PlanBlock+KindBridge.swift in Sources */,
+				3B1E4D922EBAA5FD00056144 /* GradeItem.swift in Sources */,
+				3B1E4DAD2EBAAB1C00056144 /* ExternalWorkspaceManager.swift in Sources */,
+				3B1E4D882EBAA4B700056144 /* StudyTask.swift in Sources */,
+				3B775CAA2EBB992500D492B8 /* SessionLauncherSheet.swift in Sources */,
+				3B1E4DB52EBAAD9900056144 /* PlanTimelineView.swift in Sources */,
+				3B1E4D9A2EBAA70000056144 /* ICSImport.swift in Sources */,
+				3B5EF86E2EBBF0400052DD12 /* PlannerEnginePro+ExamMeta.swift in Sources */,
+				3B1E4D9C2EBAA78D00056144 /* EventTemplate.swift in Sources */,
+				3B1E4D8C2EBAA53A00056144 /* PomodoroSession.swift in Sources */,
+				3B1E4D9E2EBAA7A900056144 /* EventOccurrence.swift in Sources */,
+				3B1E4D8A2EBAA4ED00056144 /* PlanBlock.swift in Sources */,
+				3B1E4DA52EBAA9E600056144 /* ModelContainerProvider.swift in Sources */,
+				3B775CA22EBB93B100D492B8 /* RuntimeSessionManager.swift in Sources */,
+				3B5EF8632EBBAFB20052DD12 /* ExamDayBanner.swift in Sources */,
+				3B1E4D982EBAA6E700056144 /* ScheduleSource.swift in Sources */,
+				3B1E4D7E2EBAA19A00056144 /* Term.swift in Sources */,
+				3B775C9B2EBB7E6900D492B8 /* PlannerEngineLite.swift in Sources */,
+				3B1E4D8E2EBAA57300056144 /* ProgressLog.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -259,6 +542,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = NO;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -269,12 +553,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.adelismail.FocusPad;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Debug;
 		};
@@ -291,6 +579,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = NO;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -301,12 +590,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.adelismail.FocusPad;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Release;
 		};
